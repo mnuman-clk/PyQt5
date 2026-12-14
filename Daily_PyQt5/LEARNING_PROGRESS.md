@@ -1,0 +1,23 @@
+# İlerleme
+
+Yayımlanan ders: 01 – QApplication ve QWidget (14 Aralık 2026). Dersin yayımlanması, öğrencinin alıştırmaları tamamladığı anlamına gelmez.
+
+Sıradaki: 02_Widgets/01_QLabel_QPushButton (temel widget'lar; sinyal ayrıntıları daha sonra).
+
+| Modül | Durum |
+|---|---|
+| 01_Introduction | Ders 01 |
+| 02_Widgets | Sırada |
+| 03_Layouts | Bekliyor |
+| 04_Signals_and_Slots | Bekliyor |
+| 05_MainWindow | Bekliyor |
+| 06_Dialogs | Bekliyor |
+| 07_Qt_Designer | Bekliyor |
+| 08_Model_View | Bekliyor |
+| 09_Timers_and_Event_Loop | Bekliyor |
+| 10_Threading | Bekliyor |
+| 11_File_and_Data_Management | Bekliyor |
+| 12_Serial_Communication | Bekliyor |
+| 13_Real_Time_Plotting | Bekliyor |
+| 14_Application_Architecture | Bekliyor |
+| 15_Final_Projects | Bekliyor |

@@ -1,0 +1,9 @@
+# Günlük PyQt5 Atölyesi
+
+Türkçe, uygulamalı ve AI destekli hazırlanmış eğitim serisi. Her gün tek konu; önce anlatım, sonra çözümlü örnekler ve alıştırmalar. Bu klasör mevcut kişisel çalışmalardan ayrıdır.
+
+## Başlangıç
+Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requirements.txt` çalıştır.
+
+- [Ders 01 – QApplication ve QWidget](01_Introduction/01_QApplication_QWidget/README.md)
+- [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
