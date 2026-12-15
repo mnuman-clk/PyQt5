@@ -6,4 +6,5 @@ Türkçe, uygulamalı ve AI destekli hazırlanmış eğitim serisi. Her gün tek
 Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requirements.txt` çalıştır.
 
 - [Ders 01 – QApplication ve QWidget](01_Introduction/01_QApplication_QWidget/README.md)
+- [Ders 02 – QLabel ve QPushButton](02_Widgets/01_QLabel_QPushButton/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
