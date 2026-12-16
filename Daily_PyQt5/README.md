@@ -7,4 +7,5 @@ Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requir
 
 - [Ders 01 – QApplication ve QWidget](01_Introduction/01_QApplication_QWidget/README.md)
 - [Ders 02 – QLabel ve QPushButton](02_Widgets/01_QLabel_QPushButton/README.md)
+- [Ders 03 – QLineEdit](02_Widgets/02_QLineEdit/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)

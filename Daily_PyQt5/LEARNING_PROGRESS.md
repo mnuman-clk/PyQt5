@@ -4,12 +4,14 @@ Yayımlanan ders: 01 – QApplication ve QWidget (14 Aralık 2026). Dersin yayı
 
 Yayımlanan ders: 02 – QLabel ve QPushButton (15 Aralık 2026).
 
-Sıradaki: 02_Widgets/02_QLineEdit (tek satırlı metin girişi).
+Yayımlanan ders: 03 – QLineEdit (16 Aralık 2026).
+
+Sıradaki: 02_Widgets/03_QCheckBox_QRadioButton (seçim elemanları).
 
 | Modül | Durum |
 |---|---|
 | 01_Introduction | Ders 01 |
-| 02_Widgets | Ders 02 yayımlandı; devam ediyor |
+| 02_Widgets | Ders 03 yayımlandı; devam ediyor |
 | 03_Layouts | Bekliyor |
 | 04_Signals_and_Slots | Bekliyor |
 | 05_MainWindow | Bekliyor |
