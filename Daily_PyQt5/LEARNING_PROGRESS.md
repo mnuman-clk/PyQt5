@@ -6,12 +6,14 @@ Yayımlanan ders: 02 – QLabel ve QPushButton (15 Aralık 2026).
 
 Yayımlanan ders: 03 – QLineEdit (16 Aralık 2026).
 
-Sıradaki: 02_Widgets/03_QCheckBox_QRadioButton (seçim elemanları).
+Yayımlanan ders: 04 – QCheckBox ve QRadioButton (17 Aralık 2026).
+
+Sıradaki: 02_Widgets/04_QComboBox (açılır liste).
 
 | Modül | Durum |
 |---|---|
 | 01_Introduction | Ders 01 |
-| 02_Widgets | Ders 03 yayımlandı; devam ediyor |
+| 02_Widgets | Ders 04 yayımlandı; devam ediyor |
 | 03_Layouts | Bekliyor |
 | 04_Signals_and_Slots | Bekliyor |
 | 05_MainWindow | Bekliyor |
