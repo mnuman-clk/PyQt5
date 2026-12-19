@@ -10,4 +10,5 @@ Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requir
 - [Ders 03 – QLineEdit](02_Widgets/02_QLineEdit/README.md)
 - [Ders 04 – QCheckBox ve QRadioButton](02_Widgets/03_QCheckBox_QRadioButton/README.md)
 - [Ders 05 – QComboBox](02_Widgets/04_QComboBox/README.md)
+- [Ders 06 – QSpinBox ve QDoubleSpinBox](02_Widgets/05_QSpinBox_QDoubleSpinBox/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
