@@ -12,13 +12,15 @@ Yayımlanan ders: 05 – QComboBox (18 Aralık 2026).
 
 Yayımlanan ders: 06 – QSpinBox ve QDoubleSpinBox (19 Aralık 2026).
 
-Sıradaki: 03_Layouts/01_QVBoxLayout_QHBoxLayout (temel yerleşimler).
+Yayımlanan ders: 07 – QVBoxLayout ve QHBoxLayout (20 Aralık 2026).
+
+Sıradaki: 03_Layouts/02_QGridLayout (ızgara yerleşimi).
 
 | Modül | Durum |
 |---|---|
 | 01_Introduction | Ders 01 |
 | 02_Widgets | Ders 06 yayımlandı; temel widget bölümü tamamlandı |
-| 03_Layouts | Bekliyor |
+| 03_Layouts | Ders 07 yayımlandı; devam ediyor |
 | 04_Signals_and_Slots | Bekliyor |
 | 05_MainWindow | Bekliyor |
 | 06_Dialogs | Bekliyor |
