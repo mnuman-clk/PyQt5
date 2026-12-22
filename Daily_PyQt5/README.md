@@ -13,4 +13,5 @@ Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requir
 - [Ders 06 – QSpinBox ve QDoubleSpinBox](02_Widgets/05_QSpinBox_QDoubleSpinBox/README.md)
 - [Ders 07 – QVBoxLayout ve QHBoxLayout](03_Layouts/01_QVBoxLayout_QHBoxLayout/README.md)
 - [Ders 08 – QGridLayout](03_Layouts/02_QGridLayout/README.md)
+- [Ders 09 – QFormLayout](03_Layouts/03_QFormLayout/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
