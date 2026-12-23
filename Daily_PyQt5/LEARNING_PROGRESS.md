@@ -18,14 +18,16 @@ Yayımlanan ders: 08 – QGridLayout (21 Aralık 2026).
 
 Yayımlanan ders: 09 – QFormLayout (22 Aralık 2026).
 
-Sıradaki: 04_Signals_and_Slots/01_BuiltIn_Signals (yerleşik sinyaller ve slotlar).
+Yayımlanan ders: 10 – Yerleşik sinyaller ve slotlar (23 Aralık 2026).
+
+Sıradaki: 04_Signals_and_Slots/02_Custom_Signals (pyqtSignal ve pyqtSlot).
 
 | Modül | Durum |
 |---|---|
 | 01_Introduction | Ders 01 |
 | 02_Widgets | Ders 06 yayımlandı; temel widget bölümü tamamlandı |
 | 03_Layouts | Ders 09 yayımlandı; temel layout bölümü tamamlandı |
-| 04_Signals_and_Slots | Bekliyor |
+| 04_Signals_and_Slots | Ders 10 yayımlandı; devam ediyor |
 | 05_MainWindow | Bekliyor |
 | 06_Dialogs | Bekliyor |
 | 07_Qt_Designer | Bekliyor |
