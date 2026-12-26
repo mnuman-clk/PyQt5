@@ -16,4 +16,5 @@ Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requir
 - [Ders 09 – QFormLayout](03_Layouts/03_QFormLayout/README.md)
 - [Ders 10 – Yerleşik sinyaller ve slotlar](04_Signals_and_Slots/01_BuiltIn_Signals/README.md)
 - [Ders 11 – Özel sinyaller](04_Signals_and_Slots/02_Custom_Signals/README.md)
+- [Ders 12 – QMainWindow ve merkezi widget](05_MainWindow/01_QMainWindow/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
