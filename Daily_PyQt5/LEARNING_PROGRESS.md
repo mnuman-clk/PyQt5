@@ -26,7 +26,9 @@ Yayımlanan ders: 12 – QMainWindow ve merkezi widget (26 Aralık 2026).
 
 Yayımlanan ders: 13 – Menü, araç ve durum çubukları (27 Aralık 2026).
 
-Sıradaki: 06_Dialogs/01_QMessageBox (bilgi, uyarı ve onay kutuları).
+Yayımlanan ders: 14 – QMessageBox (28 Aralık 2026).
+
+Sıradaki: 06_Dialogs/02_QInputDialog (kullanıcıdan veri alma).
 
 | Modül | Durum |
 |---|---|
@@ -35,7 +37,7 @@ Sıradaki: 06_Dialogs/01_QMessageBox (bilgi, uyarı ve onay kutuları).
 | 03_Layouts | Ders 09 yayımlandı; temel layout bölümü tamamlandı |
 | 04_Signals_and_Slots | Ders 11 yayımlandı; temel sinyal ve slot bölümü tamamlandı |
 | 05_MainWindow | Ders 13 yayımlandı; temel ana pencere bölümü tamamlandı |
-| 06_Dialogs | Bekliyor |
+| 06_Dialogs | Ders 14 yayımlandı; devam ediyor |
 | 07_Qt_Designer | Bekliyor |
 | 08_Model_View | Bekliyor |
 | 09_Timers_and_Event_Loop | Bekliyor |
