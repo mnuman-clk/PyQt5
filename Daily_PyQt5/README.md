@@ -19,4 +19,5 @@ Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requir
 - [Ders 12 – QMainWindow ve merkezi widget](05_MainWindow/01_QMainWindow/README.md)
 - [Ders 13 – Menü, araç ve durum çubukları](05_MainWindow/02_Menus_Toolbars_StatusBar/README.md)
 - [Ders 14 – QMessageBox](06_Dialogs/01_QMessageBox/README.md)
+- [Ders 15 – QInputDialog](06_Dialogs/02_QInputDialog/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
