@@ -32,7 +32,9 @@ Yayımlanan ders: 15 – QInputDialog (29 Aralık 2026).
 
 Yayımlanan ders: 16 – QFileDialog (30 Aralık 2026).
 
-Sıradaki: 06_Dialogs/04_Custom_QDialog (özel diyalog).
+Yayımlanan ders: 17 – Özel QDialog (31 Aralık 2026).
+
+Sıradaki: 07_Qt_Designer (ilk .ui dosyası ve uic.loadUi).
 
 | Modül | Durum |
 |---|---|
@@ -41,7 +43,7 @@ Sıradaki: 06_Dialogs/04_Custom_QDialog (özel diyalog).
 | 03_Layouts | Ders 09 yayımlandı; temel layout bölümü tamamlandı |
 | 04_Signals_and_Slots | Ders 11 yayımlandı; temel sinyal ve slot bölümü tamamlandı |
 | 05_MainWindow | Ders 13 yayımlandı; temel ana pencere bölümü tamamlandı |
-| 06_Dialogs | Ders 16 yayımlandı; devam ediyor |
+| 06_Dialogs | Ders 17 yayımlandı; temel diyalog bölümü tamamlandı |
 | 07_Qt_Designer | Bekliyor |
 | 08_Model_View | Bekliyor |
 | 09_Timers_and_Event_Loop | Bekliyor |
