@@ -36,7 +36,9 @@ Yayımlanan ders: 17 – Özel QDialog (31 Aralık 2026).
 
 Yayımlanan ders: 18 – Qt Designer ve uic.loadUi (1 Ocak 2027).
 
-Sıradaki: 07_Qt_Designer (pyuic5 ve setupUi).
+Yayımlanan ders: 19 – pyuic5 ve setupUi (2 Ocak 2027).
+
+Sıradaki: 08_Model_View (QListWidget ve QListView temel farkları).
 
 | Modül | Durum |
 |---|---|
@@ -46,7 +48,7 @@ Sıradaki: 07_Qt_Designer (pyuic5 ve setupUi).
 | 04_Signals_and_Slots | Ders 11 yayımlandı; temel sinyal ve slot bölümü tamamlandı |
 | 05_MainWindow | Ders 13 yayımlandı; temel ana pencere bölümü tamamlandı |
 | 06_Dialogs | Ders 17 yayımlandı; temel diyalog bölümü tamamlandı |
-| 07_Qt_Designer | Ders 18 yayımlandı; devam ediyor |
+| 07_Qt_Designer | Ders 19 yayımlandı; temel Designer bölümü tamamlandı |
 | 08_Model_View | Bekliyor |
 | 09_Timers_and_Event_Loop | Bekliyor |
 | 10_Threading | Bekliyor |

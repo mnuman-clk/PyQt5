@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Panel</class>
+ <widget class="QWidget" name="Panel">
+  <property name="windowTitle"><string>Ölçüm paneli</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="resultLabel">
+    <property name="text"><string>Ölçüm bekleniyor</string></property>
+   </widget></item>
+   <item><widget class="QPushButton" name="sampleButton">
+    <property name="text"><string>Örnek al</string></property>
+   </widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

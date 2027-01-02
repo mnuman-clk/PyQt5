@@ -23,4 +23,5 @@ Python 3 ve sanal ortam önerilir. Bu klasörde `python -m pip install -r requir
 - [Ders 16 – QFileDialog](06_Dialogs/03_QFileDialog/README.md)
 - [Ders 17 – Özel QDialog](06_Dialogs/04_Custom_QDialog/README.md)
 - [Ders 18 – Qt Designer ve uic.loadUi](07_Qt_Designer/01_LoadUi/README.md)
+- [Ders 19 – pyuic5 ve setupUi](07_Qt_Designer/02_Pyuic5_SetupUi/README.md)
 - [İlerleme ve yol haritası](LEARNING_PROGRESS.md)
